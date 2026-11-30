@@ -1,0 +1,21 @@
+﻿  main.c
+  splash.c
+  mainmenu.c
+  game.c
+  game_menus.c
+  hud.c
+  animation.c
+  rage_overlay.c
+  transition.c
+  ui.c
+  tuning.c
+  debug_tools.c
+  Generating code
+  172 of 173 functions (99.4%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  AlleyRunner.vcxproj -> C:\Users\ggkio\OneDrive\Documents\GitHub\AlleyRunner\x64\Release\AlleyRunner.exe
+  Copying CProcessing DLLs and the Assets folder next to the executable
+  0 File(s) copied
+  0 File(s) copied
